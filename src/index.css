@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+
+/* * {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+} */
+ 
+
+@font-face {
+  font-family: "br-regular";
+  src: url(./shared/fonts/SpaceGrotesk-Regular.ttf) format("truetype");
+}
+
+@font-face {
+  font-family: "br-light";
+  src: url(./shared/fonts/SpaceGrotesk-Light.ttf) format("truetype");
+}
+
+@font-face {
+  font-family: "br-bold";
+  src: url(./shared/fonts/SpaceGrotesk-Bold.ttf) format("truetype");
+}
+
+@font-face {
+  font-family: "br-semibold";
+  src: url(./shared/fonts/SpaceGrotesk-SemiBold.ttf) format("truetype");
+}
+
+@font-face {
+  font-family: "br-medium";
+  src: url(./shared/fonts/SpaceGrotesk-Medium.ttf) format("truetype");
+}
+
+
+@theme{
+  
+  --font-br-regular: 'br-regular', sans-serif,
+  --font-br-light: 'br-light', sans-serif;
+  --font-br-bold: 'br-bold', sans-serif;
+  --font-br-semibold: 'br-semibold', sans-serif;
+  --font-br-medium: 'br-medium', sans-serif;
+
+  --breakpoint-sm: 320px;
+  --breakpoint-md: 640px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
+  --breakpoint-2xl: 1536px;
+
+  --color-button-color: #B9FF66;
+  --color-black-background-colors: #191A23;
+  --color-border-background-color: #F3F3F3;
+  --color-background-color: #BDBDBD;
+  --color-navbtn-bg-color: #ffffff;
+}
+
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 1px;
+}
+::-webkit-scrollbar-thumb {
+  background-color: #070105 !important;
+  border-radius: 40px !important;
+}
+::-webkit-scrollbar-track {
+  background-color: transparent !important;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 1px;
+}
+::-webkit-scrollbar-thumb {
+  background: #000 !important;
+  border-radius: 40px !important;
+}
+
+::-webkit-scrollbar-track {
+  background-color: transparent !important;
+}
